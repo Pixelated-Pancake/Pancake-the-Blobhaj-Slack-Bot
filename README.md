@@ -1,4 +1,4 @@
-<img width="365" height="117" alt="image" src="https://github.com/user-attachments/assets/0dc195ad-d136-48da-9003-0e3e00b68a0e" />
+<img width="365" height="117" alt="image" src="https://github.com/user-attachments/assets/0dc195ad-d136-48da-9003-0e3e00b68a0e" /><br> <br>
 # Blobby the Blahaj - Slack Welcomer Bot
 ### My submission for Hack Club Advent, Day 4!
 
